@@ -1,0 +1,9 @@
+{
+  "appId": "com.example.app",
+  "appName": "tina-vue",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {
+    "iosScheme": "https"
+  }
+}
